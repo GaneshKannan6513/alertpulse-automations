@@ -1,0 +1,13 @@
+{
+  "name": "alertpulse-automations",
+  "version": "1.0.0",
+  "description": "AlertPulse social media automation and content pipeline",
+  "scripts": {
+    "scout": "node skills/devops-scout/scout.js",
+    "test-scout": "node skills/devops-scout/scout.js --dry-run"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "node-fetch": "^2.7.0"
+  }
+}
